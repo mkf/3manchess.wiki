@@ -1,5 +1,3 @@
-# Struktury API
-
 ## State
 
 https://godoc.org/github.com/ArchieT/3manchess/game#StateData

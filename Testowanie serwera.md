@@ -1,5 +1,3 @@
-# Testowanie serwera
-
 Testowanie serwera instaluje się:
 
     go get -u -v -t github.com/ArchieT/3manchess/cmd/trychessserver
